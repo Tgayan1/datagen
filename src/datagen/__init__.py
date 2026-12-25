@@ -30,6 +30,7 @@ def write_dict(file_path, data, fieldnames):
         writer.writerows(data)
 
 
+# This company manufatures rubber slippers only.
 company: Final[dict[str]] = {
     "Company": "Wealth Footwear Industries (Pvt) Ltd",
     "Abbr": "WF",
@@ -39,9 +40,20 @@ company: Final[dict[str]] = {
 }
 
 branches: Final[list[dict[str, str]]] = [
-    { "Branch": "Nelundeniya"},
-    { "Branch": "Kalagedihena"}
+    {"Branch": "Nelundeniya"},
+    {"Branch": "Kalagedihena"}
 ]
+
+buying_status = [
+    "Draft",
+    "Submitted",
+    "Partially Ordered",
+    "Ordered",
+    "Stopped",
+    "Cancelled",
+    "Expired"
+]
+
 
 def generate_purchase_items(item_groups, uoms):
     valid_groups = {g["Item Group Name"] for g in item_groups}
@@ -54,16 +66,24 @@ def generate_purchase_items(item_groups, uoms):
         return preferred if preferred in valid_uoms else fallback
 
     specs = [
-        ("RM-LTH-001", "Full Grain Cowhide Leather", raw_group, pick_uom("Sheet"), 3200.0, 1),
-        ("RM-SYN-002", "Synthetic PU Leather Roll", raw_group, pick_uom("Roll"), 14500.0, 1),
-        ("RM-EVA-003", "EVA Foam Sheet 10mm", raw_group, pick_uom("Sheet"), 1850.0, 1),
-        ("RM-RBR-004", "Molded Rubber Outsole", raw_group, pick_uom("Piece"), 680.0, 1),
-        ("RM-INS-005", "Cellulose Insole Board", raw_group, pick_uom("Sheet"), 950.0, 1),
-        ("RM-ADH-006", "PU Shoe Adhesive", cons_group, pick_uom("Litre", "Unit"), 2400.0, 1),
-        ("RM-THD-007", "Heavy Duty Polyester Thread", cons_group, pick_uom("Roll"), 750.0, 1),
-        ("RM-EYE-008", "Metal Shoe Eyelets (1000 Pack)", cons_group, pick_uom("Box", "Unit"), 1200.0, 1),
-        ("RM-LAC-009", "Cotton Waxed Shoe Laces", raw_group, pick_uom("Piece"), 120.0, 1),
-        ("RM-PKG-010", "Corrugated Shoe Packaging Box", cons_group, pick_uom("Piece"), 165.0, 0),
+        ("RM-RBR-001", "Natural Rubber Sheet",
+         raw_group, pick_uom("Sheet"), 1650.0, 1),
+        ("RM-EVA-002", "EVA Foam Sheet 12mm",
+         raw_group, pick_uom("Sheet"), 1850.0, 1),
+        ("RM-STR-003", "PVC Slipper Strap", raw_group, pick_uom("Piece"), 95.0, 1),
+        ("RM-RBS-004", "Rubber Strap (Y-Shape)",
+         raw_group, pick_uom("Piece"), 110.0, 1),
+        ("RM-PIG-005", "Rubber Pigment Masterbatch",
+         raw_group, pick_uom("Kg", "Unit"), 1400.0, 1),
+        ("RM-ADH-006", "Rubber Contact Adhesive",
+         cons_group, pick_uom("Litre", "Unit"), 2200.0, 1),
+        ("RM-MLD-007", "Silicone Mold Release Spray",
+         cons_group, pick_uom("Unit"), 950.0, 0),
+        ("RM-LBL-008", "Slipper Size Sticker Roll",
+         cons_group, pick_uom("Roll"), 450.0, 0),
+        ("RM-TAG-009", "Slipper Hang Tag", cons_group, pick_uom("Piece"), 18.0, 0),
+        ("RM-PKG-010", "Polybag Slipper Packaging",
+         cons_group, pick_uom("Piece"), 25.0, 0),
     ]
 
     items = []
@@ -80,7 +100,7 @@ def generate_purchase_items(item_groups, uoms):
             "Allow Purchase": 1,
             "Standard Selling Rate": 0,
             "Brand": "",
-            "Description": f"{name} for footwear manufacturing",
+            "Description": f"{name} for rubber slipper manufacturing",
             "Valuation Rate": rate,
             "Has Batch No": 0,
             "Has Serial No": 0,
@@ -91,12 +111,16 @@ def generate_purchase_items(item_groups, uoms):
 
 def generate_suppliers(company_name):
     supplier_specs = [
-        ("Lanka Tannery & Leather (Pvt) Ltd", "Raw Material", "Kelaniya", "Western"),
-        ("Biyagama Polymer & EVA Industries", "Raw Material", "Biyagama", "Western"),
-        ("Ceylon Rubber Sole Works", "Raw Material", "Negombo", "Western"),
-        ("Colombo Textile & Laces Co.", "Raw Material", "Colombo", "Western"),
-        ("Sabaragamuwa Adhesives & Chemicals", "Raw Material", "Ratnapura", "Sabaragamuwa"),
-        ("Kandy Packaging Solutions (Pvt) Ltd", "Local", "Kandy", "Central"),
+        ("Lanka Natural Rubber & Latex (Pvt) Ltd",
+         "Raw Material", "Kalutara", "Western"),
+        ("Biyagama Polymer & EVA Industries",
+         "Raw Material", "Biyagama", "Western"),
+        ("Ceylon PVC & Rubber Straps Co.", "Raw Material", "Negombo", "Western"),
+        ("Colombo Pigments & Chemicals (Pvt) Ltd",
+         "Raw Material", "Colombo", "Western"),
+        ("Sabaragamuwa Adhesives & Solvents",
+         "Raw Material", "Ratnapura", "Sabaragamuwa"),
+        ("Kandy Packaging & Labels (Pvt) Ltd", "Local", "Kandy", "Central"),
     ]
 
     suppliers = []
@@ -166,7 +190,8 @@ def generate_buying_transactions(company_name, abbr, suppliers, items):
             req_date = po_date + timedelta(days=7)
             pi_date = min(date(2026, 12, 31), po_date + timedelta(days=5))
             due_date = pi_date + timedelta(days=30)
-            pe_date = min(date(2026, 12, 31), pi_date + timedelta(days=random.randint(3, 10)))
+            pe_date = min(date(2026, 12, 31), pi_date +
+                          timedelta(days=random.randint(3, 10)))
 
             supplier = random.choice(suppliers)["Supplier Name"]
             selected_items = random.sample(items, k=random.randint(1, 3))
@@ -293,9 +318,15 @@ def main():
         company["Company"], company["Abbr"], suppliers, items
     )
 
-    write_dict("generated/buying/Item.csv", items, read_headers("csv/buying/Item.csv"))
-    write_dict("generated/buying/Supplier.csv", suppliers, read_headers("csv/buying/Supplier.csv"))
-    write_dict("generated/buying/Supplier Quotation.csv", quotations, read_headers("csv/buying/Supplier Quotation.csv"))
-    write_dict("generated/buying/Purchase Order.csv", orders, read_headers("csv/buying/Purchase Order.csv"))
-    write_dict("generated/buying/Purchase Invoice.csv", invoices, read_headers("csv/buying/Purchase Invoice.csv"))
-    write_dict("generated/buying/Payment Entry.csv", payments, read_headers("csv/buying/Payment Entry.csv"))
+    write_dict("generated/buying/Item.csv", items,
+               read_headers("csv/buying/Item.csv"))
+    write_dict("generated/buying/Supplier.csv", suppliers,
+               read_headers("csv/buying/Supplier.csv"))
+    write_dict("generated/buying/Supplier Quotation.csv", quotations,
+               read_headers("csv/buying/Supplier Quotation.csv"))
+    write_dict("generated/buying/Purchase Order.csv", orders,
+               read_headers("csv/buying/Purchase Order.csv"))
+    write_dict("generated/buying/Purchase Invoice.csv", invoices,
+               read_headers("csv/buying/Purchase Invoice.csv"))
+    write_dict("generated/buying/Payment Entry.csv", payments,
+               read_headers("csv/buying/Payment Entry.csv"))

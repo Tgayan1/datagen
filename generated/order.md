@@ -4,7 +4,7 @@
 - buying
     - item
     - supplier
-    - supplier quotation
-    - purchase order
+    - supplier quotation (skip series)
+    - purchase order (skip series)
     - purchase invoice
     - purchase entry

@@ -1,11 +1,11 @@
 Item Code,Item Name,Item Group,Default Unit of Measure,Maintain Stock,Is Fixed Asset,Asset Category,Allow Sales,Allow Purchase,Standard Selling Rate,Brand,Description,Valuation Rate,Has Batch No,Has Serial No,Include Item In Manufacturing
-RM-LTH-001,Full Grain Cowhide Leather,Raw Material,Sheet,1,0,,0,1,0,,Full Grain Cowhide Leather for footwear manufacturing,3200.0,0,0,1
-RM-SYN-002,Synthetic PU Leather Roll,Raw Material,Roll,1,0,,0,1,0,,Synthetic PU Leather Roll for footwear manufacturing,14500.0,0,0,1
-RM-EVA-003,EVA Foam Sheet 10mm,Raw Material,Sheet,1,0,,0,1,0,,EVA Foam Sheet 10mm for footwear manufacturing,1850.0,0,0,1
-RM-RBR-004,Molded Rubber Outsole,Raw Material,Piece,1,0,,0,1,0,,Molded Rubber Outsole for footwear manufacturing,680.0,0,0,1
-RM-INS-005,Cellulose Insole Board,Raw Material,Sheet,1,0,,0,1,0,,Cellulose Insole Board for footwear manufacturing,950.0,0,0,1
-RM-ADH-006,PU Shoe Adhesive,Consumable,Litre,1,0,,0,1,0,,PU Shoe Adhesive for footwear manufacturing,2400.0,0,0,1
-RM-THD-007,Heavy Duty Polyester Thread,Consumable,Roll,1,0,,0,1,0,,Heavy Duty Polyester Thread for footwear manufacturing,750.0,0,0,1
-RM-EYE-008,Metal Shoe Eyelets (1000 Pack),Consumable,Box,1,0,,0,1,0,,Metal Shoe Eyelets (1000 Pack) for footwear manufacturing,1200.0,0,0,1
-RM-LAC-009,Cotton Waxed Shoe Laces,Raw Material,Piece,1,0,,0,1,0,,Cotton Waxed Shoe Laces for footwear manufacturing,120.0,0,0,1
-RM-PKG-010,Corrugated Shoe Packaging Box,Consumable,Piece,1,0,,0,1,0,,Corrugated Shoe Packaging Box for footwear manufacturing,165.0,0,0,0
+RM-RBR-001,Natural Rubber Sheet,Raw Material,Sheet,1,0,,0,1,0,,Natural Rubber Sheet for rubber slipper manufacturing,1650.0,0,0,1
+RM-EVA-002,EVA Foam Sheet 12mm,Raw Material,Sheet,1,0,,0,1,0,,EVA Foam Sheet 12mm for rubber slipper manufacturing,1850.0,0,0,1
+RM-STR-003,PVC Slipper Strap,Raw Material,Piece,1,0,,0,1,0,,PVC Slipper Strap for rubber slipper manufacturing,95.0,0,0,1
+RM-RBS-004,Rubber Strap (Y-Shape),Raw Material,Piece,1,0,,0,1,0,,Rubber Strap (Y-Shape) for rubber slipper manufacturing,110.0,0,0,1
+RM-PIG-005,Rubber Pigment Masterbatch,Raw Material,Kg,1,0,,0,1,0,,Rubber Pigment Masterbatch for rubber slipper manufacturing,1400.0,0,0,1
+RM-ADH-006,Rubber Contact Adhesive,Consumable,Litre,1,0,,0,1,0,,Rubber Contact Adhesive for rubber slipper manufacturing,2200.0,0,0,1
+RM-MLD-007,Silicone Mold Release Spray,Consumable,Unit,1,0,,0,1,0,,Silicone Mold Release Spray for rubber slipper manufacturing,950.0,0,0,0
+RM-LBL-008,Slipper Size Sticker Roll,Consumable,Roll,1,0,,0,1,0,,Slipper Size Sticker Roll for rubber slipper manufacturing,450.0,0,0,0
+RM-TAG-009,Slipper Hang Tag,Consumable,Piece,1,0,,0,1,0,,Slipper Hang Tag for rubber slipper manufacturing,18.0,0,0,0
+RM-PKG-010,Polybag Slipper Packaging,Consumable,Piece,1,0,,0,1,0,,Polybag Slipper Packaging for rubber slipper manufacturing,25.0,0,0,0
