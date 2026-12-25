@@ -374,14 +374,42 @@ def generate_customers(count, company_name, abbr):
     return customers
 
 
-def generate_sales_transactions(company_name, abbr, customers, year, count,
-                                series_formats):
-    products = [
+def generate_sales_items():
+    product_specs = [
         ("SLP-RBR-001", "Classic Rubber Slippers", 850.0),
         ("SLP-EVA-002", "EVA Comfort Slippers", 1250.0),
         ("SLP-STR-003", "Premium Strap Slippers", 1450.0),
         ("SLP-KID-004", "Kids Printed Slippers", 750.0),
         ("SLP-LTH-005", "Executive Leather Sandals", 2250.0),
+    ]
+    items = []
+    for item_code, item_name, selling_rate in product_specs:
+        items.append({
+            "Item Code": item_code,
+            "Item Name": item_name,
+            "Item Group": "Product",
+            "Default Unit of Measure": "Pair",
+            "Maintain Stock": 1,
+            "Is Fixed Asset": 0,
+            "Asset Category": "",
+            "Allow Sales": 1,
+            "Allow Purchase": 0,
+            "Standard Selling Rate": selling_rate,
+            "Brand": "",
+            "Description": item_name,
+            "Valuation Rate": round(selling_rate * 0.6, 2),
+            "Has Batch No": 0,
+            "Has Serial No": 0,
+            "Include Item In Manufacturing": 1,
+        })
+    return items
+
+
+def generate_sales_transactions(company_name, abbr, customers, items, year, count,
+                                series_formats):
+    products = [
+        (item["Item Code"], item["Item Name"], item["Standard Selling Rate"])
+        for item in items
     ]
     quotations, orders, invoices, payments = [], [], [], []
     first_day = date(year, 1, 1)
@@ -541,13 +569,15 @@ def main():
         parser.error(f"Missing series formats for: {', '.join(missing)}")
 
     customers = generate_customers(args.customers, company["Company"], company["Abbr"])
+    items = generate_sales_items()
     quotations, orders, invoices, payments = generate_sales_transactions(
-        company["Company"], company["Abbr"], customers, args.year,
+        company["Company"], company["Abbr"], customers, items, args.year,
         args.sales, series_formats
     )
     output_dir.mkdir(parents=True, exist_ok=True)
     outputs = (
         ("Customer.csv", customers),
+        ("Item.csv", items),
         ("Quotation.csv", quotations),
         ("Sales Order.csv", orders),
         ("Sales Invoice.csv", invoices),

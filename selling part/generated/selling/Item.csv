@@ -1,0 +1,6 @@
+Item Code,Item Name,Item Group,Default Unit of Measure,Maintain Stock,Is Fixed Asset,Asset Category,Allow Sales,Allow Purchase,Standard Selling Rate,Brand,Description,Valuation Rate,Has Batch No,Has Serial No,Include Item In Manufacturing
+SLP-RBR-001,Classic Rubber Slippers,Product,Pair,1,0,,1,0,850.0,,Classic Rubber Slippers,510.0,0,0,1
+SLP-EVA-002,EVA Comfort Slippers,Product,Pair,1,0,,1,0,1250.0,,EVA Comfort Slippers,750.0,0,0,1
+SLP-STR-003,Premium Strap Slippers,Product,Pair,1,0,,1,0,1450.0,,Premium Strap Slippers,870.0,0,0,1
+SLP-KID-004,Kids Printed Slippers,Product,Pair,1,0,,1,0,750.0,,Kids Printed Slippers,450.0,0,0,1
+SLP-LTH-005,Executive Leather Sandals,Product,Pair,1,0,,1,0,2250.0,,Executive Leather Sandals,1350.0,0,0,1
