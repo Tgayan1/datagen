@@ -1,0 +1,99 @@
+Series,Supplier,Company,Status,Date,Currency,Exchange Rate,Item Code (Items),Quantity (Items),Stock UOM (Items),UOM (Items),UOM Conversion Factor (Items),Rate (Company Currency) (Items),Amount (Company Currency) (Items),Ordered Qty (Items)
+PUR-SQTN-2026-0001,Sabaragamuwa Adhesives & Chemicals,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-03,LKR,1,RM-LTH-001,198,Sheet,Sheet,1,3175.24,628697.52,198
+PUR-SQTN-2026-0001,Sabaragamuwa Adhesives & Chemicals,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-03,LKR,1,RM-EVA-003,59,Sheet,Sheet,1,1797.33,106042.47,59
+PUR-SQTN-2026-0002,Lanka Tannery & Leather (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-10,LKR,1,RM-ADH-006,31,Litre,Litre,1,2455.14,76109.34,31
+PUR-SQTN-2026-0002,Lanka Tannery & Leather (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-10,LKR,1,RM-INS-005,51,Sheet,Sheet,1,994.95,50742.45,51
+PUR-SQTN-2026-0003,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-19,LKR,1,RM-ADH-006,31,Litre,Litre,1,2438.7,75599.7,31
+PUR-SQTN-2026-0003,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-19,LKR,1,RM-RBR-004,40,Piece,Piece,1,704.16,28166.4,40
+PUR-SQTN-2026-0003,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-19,LKR,1,RM-SYN-002,117,Roll,Roll,1,14178.06,1658833.02,117
+PUR-SQTN-2026-0004,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-25,LKR,1,RM-INS-005,156,Sheet,Sheet,1,971.77,151596.12,156
+PUR-SQTN-2026-0004,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-25,LKR,1,RM-SYN-002,138,Roll,Roll,1,14325.21,1976878.98,138
+PUR-SQTN-2026-0004,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-01-25,LKR,1,RM-EVA-003,195,Sheet,Sheet,1,1817.49,354410.55,195
+PUR-SQTN-2026-0005,Colombo Textile & Laces Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-02-03,LKR,1,RM-SYN-002,165,Roll,Roll,1,15045.73,2482545.45,165
+PUR-SQTN-2026-0005,Colombo Textile & Laces Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-02-03,LKR,1,RM-RBR-004,74,Piece,Piece,1,690.57,51102.18,74
+PUR-SQTN-2026-0006,Ceylon Rubber Sole Works,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-02-11,LKR,1,RM-RBR-004,163,Piece,Piece,1,682.65,111271.95,163
+PUR-SQTN-2026-0007,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-02-18,LKR,1,RM-LAC-009,146,Piece,Piece,1,115.09,16803.14,146
+PUR-SQTN-2026-0008,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-02-24,LKR,1,RM-PKG-010,118,Piece,Piece,1,163.05,19239.9,118
+PUR-SQTN-2026-0008,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-02-24,LKR,1,RM-SYN-002,155,Roll,Roll,1,14139.55,2191630.25,155
+PUR-SQTN-2026-0009,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-05,LKR,1,RM-INS-005,95,Sheet,Sheet,1,943.8,89661.0,95
+PUR-SQTN-2026-0009,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-05,LKR,1,RM-ADH-006,20,Litre,Litre,1,2508.92,50178.4,20
+PUR-SQTN-2026-0009,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-05,LKR,1,RM-SYN-002,148,Roll,Roll,1,14879.85,2202217.8,148
+PUR-SQTN-2026-0010,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-12,LKR,1,RM-PKG-010,115,Piece,Piece,1,169.33,19472.95,115
+PUR-SQTN-2026-0010,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-12,LKR,1,RM-RBR-004,155,Piece,Piece,1,708.46,109811.3,155
+PUR-SQTN-2026-0010,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-12,LKR,1,RM-EVA-003,145,Sheet,Sheet,1,1761.1,255359.5,145
+PUR-SQTN-2026-0011,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-17,LKR,1,RM-SYN-002,37,Roll,Roll,1,15193.08,562143.96,37
+PUR-SQTN-2026-0011,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-17,LKR,1,RM-PKG-010,52,Piece,Piece,1,158.87,8261.24,52
+PUR-SQTN-2026-0011,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-17,LKR,1,RM-EYE-008,160,Box,Box,1,1159.82,185571.2,160
+PUR-SQTN-2026-0012,Sabaragamuwa Adhesives & Chemicals,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-25,LKR,1,RM-RBR-004,191,Piece,Piece,1,690.19,131826.29,191
+PUR-SQTN-2026-0012,Sabaragamuwa Adhesives & Chemicals,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-25,LKR,1,RM-INS-005,152,Sheet,Sheet,1,945.39,143699.28,152
+PUR-SQTN-2026-0012,Sabaragamuwa Adhesives & Chemicals,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-03-25,LKR,1,RM-THD-007,77,Roll,Roll,1,717.3,55232.1,77
+PUR-SQTN-2026-0013,Sabaragamuwa Adhesives & Chemicals,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-04-05,LKR,1,RM-LTH-001,38,Sheet,Sheet,1,3266.51,124127.38,38
+PUR-SQTN-2026-0014,Ceylon Rubber Sole Works,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-04-10,LKR,1,RM-LAC-009,80,Piece,Piece,1,117.34,9387.2,80
+PUR-SQTN-2026-0015,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-04-19,LKR,1,RM-PKG-010,141,Piece,Piece,1,170.07,23979.87,141
+PUR-SQTN-2026-0015,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-04-19,LKR,1,RM-EYE-008,44,Box,Box,1,1151.63,50671.72,44
+PUR-SQTN-2026-0015,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-04-19,LKR,1,RM-RBR-004,110,Piece,Piece,1,674.8,74228.0,110
+PUR-SQTN-2026-0016,Lanka Tannery & Leather (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-04-24,LKR,1,RM-ADH-006,83,Litre,Litre,1,2325.98,193056.34,83
+PUR-SQTN-2026-0016,Lanka Tannery & Leather (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-04-24,LKR,1,RM-SYN-002,134,Roll,Roll,1,13978.26,1873086.84,134
+PUR-SQTN-2026-0017,Lanka Tannery & Leather (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-05-04,LKR,1,RM-LAC-009,32,Piece,Piece,1,121.83,3898.56,32
+PUR-SQTN-2026-0017,Lanka Tannery & Leather (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-05-04,LKR,1,RM-SYN-002,23,Roll,Roll,1,15180.04,349140.92,23
+PUR-SQTN-2026-0018,Colombo Textile & Laces Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-05-11,LKR,1,RM-THD-007,35,Roll,Roll,1,724.85,25369.75,35
+PUR-SQTN-2026-0019,Ceylon Rubber Sole Works,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-05-18,LKR,1,RM-LAC-009,59,Piece,Piece,1,116.28,6860.52,59
+PUR-SQTN-2026-0019,Ceylon Rubber Sole Works,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-05-18,LKR,1,RM-EYE-008,34,Box,Box,1,1209.5,41123.0,34
+PUR-SQTN-2026-0020,Lanka Tannery & Leather (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-05-26,LKR,1,RM-PKG-010,142,Piece,Piece,1,165.05,23437.1,142
+PUR-SQTN-2026-0021,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-06-03,LKR,1,RM-PKG-010,37,Piece,Piece,1,167.89,6211.93,37
+PUR-SQTN-2026-0022,Sabaragamuwa Adhesives & Chemicals,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-06-10,LKR,1,RM-LTH-001,188,Sheet,Sheet,1,3226.78,606634.64,188
+PUR-SQTN-2026-0022,Sabaragamuwa Adhesives & Chemicals,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-06-10,LKR,1,RM-SYN-002,100,Roll,Roll,1,15130.32,1513032.0,100
+PUR-SQTN-2026-0022,Sabaragamuwa Adhesives & Chemicals,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-06-10,LKR,1,RM-THD-007,191,Roll,Roll,1,766.21,146346.11,191
+PUR-SQTN-2026-0023,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-06-18,LKR,1,RM-INS-005,38,Sheet,Sheet,1,903.38,34328.44,38
+PUR-SQTN-2026-0023,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-06-18,LKR,1,RM-EYE-008,38,Box,Box,1,1204.52,45771.76,38
+PUR-SQTN-2026-0023,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-06-18,LKR,1,RM-ADH-006,87,Litre,Litre,1,2311.79,201125.73,87
+PUR-SQTN-2026-0024,Ceylon Rubber Sole Works,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-06-24,LKR,1,RM-EYE-008,159,Box,Box,1,1224.42,194682.78,159
+PUR-SQTN-2026-0025,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-07-05,LKR,1,RM-EVA-003,87,Sheet,Sheet,1,1778.85,154759.95,87
+PUR-SQTN-2026-0026,Ceylon Rubber Sole Works,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-07-12,LKR,1,RM-PKG-010,107,Piece,Piece,1,160.11,17131.77,107
+PUR-SQTN-2026-0026,Ceylon Rubber Sole Works,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-07-12,LKR,1,RM-RBR-004,149,Piece,Piece,1,679.22,101203.78,149
+PUR-SQTN-2026-0027,Ceylon Rubber Sole Works,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-07-19,LKR,1,RM-LTH-001,105,Sheet,Sheet,1,3286.76,345109.8,105
+PUR-SQTN-2026-0028,Sabaragamuwa Adhesives & Chemicals,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-07-26,LKR,1,RM-THD-007,48,Roll,Roll,1,718.14,34470.72,48
+PUR-SQTN-2026-0028,Sabaragamuwa Adhesives & Chemicals,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-07-26,LKR,1,RM-LAC-009,159,Piece,Piece,1,114.43,18194.37,159
+PUR-SQTN-2026-0028,Sabaragamuwa Adhesives & Chemicals,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-07-26,LKR,1,RM-LTH-001,169,Sheet,Sheet,1,3216.81,543640.89,169
+PUR-SQTN-2026-0029,Ceylon Rubber Sole Works,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-08-03,LKR,1,RM-ADH-006,73,Litre,Litre,1,2443.7,178390.1,73
+PUR-SQTN-2026-0030,Sabaragamuwa Adhesives & Chemicals,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-08-12,LKR,1,RM-EVA-003,65,Sheet,Sheet,1,1920.56,124836.4,65
+PUR-SQTN-2026-0030,Sabaragamuwa Adhesives & Chemicals,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-08-12,LKR,1,RM-RBR-004,65,Piece,Piece,1,696.09,45245.85,65
+PUR-SQTN-2026-0030,Sabaragamuwa Adhesives & Chemicals,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-08-12,LKR,1,RM-PKG-010,125,Piece,Piece,1,169.99,21248.75,125
+PUR-SQTN-2026-0031,Colombo Textile & Laces Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-08-17,LKR,1,RM-EYE-008,76,Box,Box,1,1163.95,88460.2,76
+PUR-SQTN-2026-0032,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-08-25,LKR,1,RM-RBR-004,122,Piece,Piece,1,668.32,81535.04,122
+PUR-SQTN-2026-0033,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-04,LKR,1,RM-ADH-006,86,Litre,Litre,1,2322.86,199765.96,86
+PUR-SQTN-2026-0033,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-04,LKR,1,RM-LTH-001,29,Sheet,Sheet,1,3074.69,89166.01,29
+PUR-SQTN-2026-0033,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-04,LKR,1,RM-SYN-002,108,Roll,Roll,1,14831.39,1601790.12,108
+PUR-SQTN-2026-0034,Colombo Textile & Laces Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-12,LKR,1,RM-RBR-004,131,Piece,Piece,1,646.12,84641.72,131
+PUR-SQTN-2026-0034,Colombo Textile & Laces Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-12,LKR,1,RM-INS-005,195,Sheet,Sheet,1,970.85,189315.75,195
+PUR-SQTN-2026-0034,Colombo Textile & Laces Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-12,LKR,1,RM-LTH-001,113,Sheet,Sheet,1,3178.02,359116.26,113
+PUR-SQTN-2026-0035,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-18,LKR,1,RM-LAC-009,190,Piece,Piece,1,118.9,22591.0,190
+PUR-SQTN-2026-0035,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-18,LKR,1,RM-INS-005,198,Sheet,Sheet,1,930.59,184256.82,198
+PUR-SQTN-2026-0036,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-25,LKR,1,RM-EVA-003,160,Sheet,Sheet,1,1911.74,305878.4,160
+PUR-SQTN-2026-0036,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-25,LKR,1,RM-INS-005,93,Sheet,Sheet,1,922.47,85789.71,93
+PUR-SQTN-2026-0036,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-09-25,LKR,1,RM-THD-007,139,Roll,Roll,1,745.63,103642.57,139
+PUR-SQTN-2026-0037,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-10-04,LKR,1,RM-INS-005,151,Sheet,Sheet,1,965.57,145801.07,151
+PUR-SQTN-2026-0038,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-10-10,LKR,1,RM-EVA-003,26,Sheet,Sheet,1,1766.05,45917.3,26
+PUR-SQTN-2026-0039,Colombo Textile & Laces Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-10-17,LKR,1,RM-PKG-010,146,Piece,Piece,1,163.34,23847.64,146
+PUR-SQTN-2026-0039,Colombo Textile & Laces Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-10-17,LKR,1,RM-RBR-004,187,Piece,Piece,1,692.76,129546.12,187
+PUR-SQTN-2026-0039,Colombo Textile & Laces Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-10-17,LKR,1,RM-THD-007,128,Roll,Roll,1,728.91,93300.48,128
+PUR-SQTN-2026-0040,Lanka Tannery & Leather (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-10-24,LKR,1,RM-EVA-003,190,Sheet,Sheet,1,1855.76,352594.4,190
+PUR-SQTN-2026-0040,Lanka Tannery & Leather (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-10-24,LKR,1,RM-EYE-008,133,Box,Box,1,1213.52,161398.16,133
+PUR-SQTN-2026-0041,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-11-05,LKR,1,RM-EYE-008,83,Box,Box,1,1240.78,102984.74,83
+PUR-SQTN-2026-0041,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-11-05,LKR,1,RM-PKG-010,153,Piece,Piece,1,164.75,25206.75,153
+PUR-SQTN-2026-0041,Biyagama Polymer & EVA Industries,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-11-05,LKR,1,RM-INS-005,90,Sheet,Sheet,1,944.29,84986.1,90
+PUR-SQTN-2026-0042,Ceylon Rubber Sole Works,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-11-11,LKR,1,RM-SYN-002,79,Roll,Roll,1,14330.4,1132101.6,79
+PUR-SQTN-2026-0042,Ceylon Rubber Sole Works,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-11-11,LKR,1,RM-EVA-003,200,Sheet,Sheet,1,1797.08,359416.0,200
+PUR-SQTN-2026-0042,Ceylon Rubber Sole Works,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-11-11,LKR,1,RM-LAC-009,124,Piece,Piece,1,117.97,14628.28,124
+PUR-SQTN-2026-0043,Colombo Textile & Laces Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-11-17,LKR,1,RM-PKG-010,167,Piece,Piece,1,163.03,27226.01,167
+PUR-SQTN-2026-0043,Colombo Textile & Laces Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-11-17,LKR,1,RM-LTH-001,110,Sheet,Sheet,1,3135.56,344911.6,110
+PUR-SQTN-2026-0044,Colombo Textile & Laces Co.,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-11-26,LKR,1,RM-INS-005,131,Sheet,Sheet,1,948.64,124271.84,131
+PUR-SQTN-2026-0045,Kandy Packaging Solutions (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-12-05,LKR,1,RM-EYE-008,52,Box,Box,1,1257.69,65399.88,52
+PUR-SQTN-2026-0046,Lanka Tannery & Leather (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-12-11,LKR,1,RM-THD-007,66,Roll,Roll,1,716.27,47273.82,66
+PUR-SQTN-2026-0046,Lanka Tannery & Leather (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-12-11,LKR,1,RM-EVA-003,103,Sheet,Sheet,1,1796.66,185055.98,103
+PUR-SQTN-2026-0046,Lanka Tannery & Leather (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-12-11,LKR,1,RM-EYE-008,106,Box,Box,1,1231.35,130523.1,106
+PUR-SQTN-2026-0047,Lanka Tannery & Leather (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-12-18,LKR,1,RM-LTH-001,33,Sheet,Sheet,1,3359.97,110879.01,33
+PUR-SQTN-2026-0047,Lanka Tannery & Leather (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-12-18,LKR,1,RM-LAC-009,77,Piece,Piece,1,121.8,9378.6,77
+PUR-SQTN-2026-0048,Lanka Tannery & Leather (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-12-24,LKR,1,RM-EVA-003,141,Sheet,Sheet,1,1881.35,265270.35,141
+PUR-SQTN-2026-0048,Lanka Tannery & Leather (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-12-24,LKR,1,RM-RBR-004,139,Piece,Piece,1,693.56,96404.84,139
+PUR-SQTN-2026-0048,Lanka Tannery & Leather (Pvt) Ltd,Wealth Footwear Industries (Pvt) Ltd,Ordered,2026-12-24,LKR,1,RM-PKG-010,62,Piece,Piece,1,166.75,10338.5,62

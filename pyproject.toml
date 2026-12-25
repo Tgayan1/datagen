@@ -1,0 +1,19 @@
+[project]
+name = "datagen"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Kavindu Santhusa", email = "89186091+ksenginew@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "faker>=40.83.0",
+]
+
+[project.scripts]
+datagen = "datagen:main"
+
+[build-system]
+requires = ["uv_build>=0.12.21,<0.13.0"]
+build-backend = "uv_build"

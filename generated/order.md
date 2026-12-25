@@ -1,0 +1,10 @@
+- company
+    - company
+    - branch
+- buying
+    - item
+    - supplier
+    - supplier quotation
+    - purchase order
+    - purchase invoice
+    - purchase entry

@@ -1,0 +1,15 @@
+"Department","Parent Department","Company","Is Group"
+"All Departments","","",1
+"Accounts","All Departments","Wealth Footwear Industries (Pvt) Ltd",0
+"Customer Service","All Departments","Wealth Footwear Industries (Pvt) Ltd",0
+"Dispatch","All Departments","Wealth Footwear Industries (Pvt) Ltd",0
+"Human Resources","All Departments","Wealth Footwear Industries (Pvt) Ltd",0
+"Legal","All Departments","Wealth Footwear Industries (Pvt) Ltd",0
+"Management","All Departments","Wealth Footwear Industries (Pvt) Ltd",0
+"Marketing","All Departments","Wealth Footwear Industries (Pvt) Ltd",0
+"Operations","All Departments","Wealth Footwear Industries (Pvt) Ltd",0
+"Production","All Departments","Wealth Footwear Industries (Pvt) Ltd",0
+"Purchase","All Departments","Wealth Footwear Industries (Pvt) Ltd",0
+"Quality Management","All Departments","Wealth Footwear Industries (Pvt) Ltd",0
+"Research & Development","All Departments","Wealth Footwear Industries (Pvt) Ltd",0
+"Sales","All Departments","Wealth Footwear Industries (Pvt) Ltd",0
