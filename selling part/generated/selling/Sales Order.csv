@@ -1,0 +1,137 @@
+Company,Series,Customer,Order Type,Date,Delivery Date,Currency,Exchange Rate,Price List,Price List Currency,Price List Exchange Rate,Status,Item Code (Items),Item Name (Items),Quantity (Items),UOM (Items),UOM Conversion Factor (Items),Rate (Items)
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0001,Summit Commerce Pvt Ltd,Sales,2026-03-13,2026-03-20,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,63,Pair,1,1304.11
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0001,Summit Commerce Pvt Ltd,Sales,2026-03-13,2026-03-20,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,62,Pair,1,1507.09
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0001,Summit Commerce Pvt Ltd,Sales,2026-03-13,2026-03-20,LKR,1,Standard Selling,LKR,1,Completed,SLP-LTH-005,Executive Leather Sandals,77,Pair,1,2285.33
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0002,Southern Trading Pvt Ltd,Sales,2026-02-21,2026-02-28,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,51,Pair,1,1307.95
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0002,Southern Trading Pvt Ltd,Sales,2026-02-21,2026-02-28,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,119,Pair,1,1483.23
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0003,Eastern Supplies Pvt Ltd,Sales,2026-12-22,2026-12-29,LKR,1,Standard Selling,LKR,1,Completed,SLP-LTH-005,Executive Leather Sandals,120,Pair,1,2174.78
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0003,Eastern Supplies Pvt Ltd,Sales,2026-12-22,2026-12-29,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,88,Pair,1,1246.76
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0004,Summit Merchants Group,Sales,2026-04-20,2026-04-27,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,51,Pair,1,807.68
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0004,Summit Merchants Group,Sales,2026-04-20,2026-04-27,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,55,Pair,1,1330.73
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0004,Summit Merchants Group,Sales,2026-04-20,2026-04-27,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,16,Pair,1,827.32
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0005,Eastern Retail Pvt Ltd,Sales,2026-12-11,2026-12-18,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,130,Pair,1,832.08
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0005,Eastern Retail Pvt Ltd,Sales,2026-12-11,2026-12-18,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,127,Pair,1,746.59
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0005,Eastern Retail Pvt Ltd,Sales,2026-12-11,2026-12-18,LKR,1,Standard Selling,LKR,1,Completed,SLP-LTH-005,Executive Leather Sandals,68,Pair,1,2202.71
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0006,Southern Merchants Group,Sales,2026-07-27,2026-08-03,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,147,Pair,1,1439.92
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0006,Southern Merchants Group,Sales,2026-07-27,2026-08-03,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,17,Pair,1,723.75
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0007,Island Merchants Distributors,Sales,2026-10-28,2026-11-04,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,121,Pair,1,1491.77
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0007,Island Merchants Distributors,Sales,2026-10-28,2026-11-04,LKR,1,Standard Selling,LKR,1,Completed,SLP-LTH-005,Executive Leather Sandals,140,Pair,1,2171.33
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0008,Ceylon Supplies Pvt Ltd,Sales,2026-05-12,2026-05-19,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,27,Pair,1,1341.69
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0008,Ceylon Supplies Pvt Ltd,Sales,2026-05-12,2026-05-19,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,94,Pair,1,1494.96
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0008,Ceylon Supplies Pvt Ltd,Sales,2026-05-12,2026-05-19,LKR,1,Standard Selling,LKR,1,Completed,SLP-LTH-005,Executive Leather Sandals,41,Pair,1,2348.03
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0009,Ceylon Commerce Group,Sales,2026-12-12,2026-12-19,LKR,1,Standard Selling,LKR,1,Completed,SLP-LTH-005,Executive Leather Sandals,59,Pair,1,2260.48
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0009,Ceylon Commerce Group,Sales,2026-12-12,2026-12-19,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,107,Pair,1,1297.56
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0010,Southern Commerce Distributors,Sales,2026-08-01,2026-08-08,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,92,Pair,1,757.84
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0011,Southern Merchants Group,Sales,2026-09-23,2026-09-30,LKR,1,Standard Selling,LKR,1,Completed,SLP-LTH-005,Executive Leather Sandals,33,Pair,1,2376.89
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0011,Southern Merchants Group,Sales,2026-09-23,2026-09-30,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,70,Pair,1,1504.32
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0012,Ceylon Trading Distributors,Sales,2026-03-18,2026-03-25,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,59,Pair,1,886.88
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0012,Ceylon Trading Distributors,Sales,2026-03-18,2026-03-25,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,108,Pair,1,760.7
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0012,Ceylon Trading Distributors,Sales,2026-03-18,2026-03-25,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,72,Pair,1,1211.48
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0013,Eastern Retail Pvt Ltd,Sales,2026-02-28,2026-03-07,LKR,1,Standard Selling,LKR,1,Completed,SLP-LTH-005,Executive Leather Sandals,73,Pair,1,2405.86
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0013,Eastern Retail Pvt Ltd,Sales,2026-02-28,2026-03-07,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,41,Pair,1,757.01
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0013,Eastern Retail Pvt Ltd,Sales,2026-02-28,2026-03-07,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,128,Pair,1,881.27
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0014,Eastern Supplies Pvt Ltd,Sales,2026-08-20,2026-08-27,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,131,Pair,1,756.38
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0014,Eastern Supplies Pvt Ltd,Sales,2026-08-20,2026-08-27,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,73,Pair,1,1323.98
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0014,Eastern Supplies Pvt Ltd,Sales,2026-08-20,2026-08-27,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,80,Pair,1,1521.86
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0015,Southern Merchants Group,Sales,2026-11-19,2026-11-26,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,95,Pair,1,1437.77
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0015,Southern Merchants Group,Sales,2026-11-19,2026-11-26,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,148,Pair,1,1200.59
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0015,Southern Merchants Group,Sales,2026-11-19,2026-11-26,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,48,Pair,1,735.05
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0016,Eastern Commerce Group,Sales,2026-04-21,2026-04-28,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,62,Pair,1,793.71
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0016,Eastern Commerce Group,Sales,2026-04-21,2026-04-28,LKR,1,Standard Selling,LKR,1,Completed,SLP-LTH-005,Executive Leather Sandals,109,Pair,1,2402.17
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0016,Eastern Commerce Group,Sales,2026-04-21,2026-04-28,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,15,Pair,1,902.17
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0017,Summit Merchants Group,Sales,2026-09-03,2026-09-10,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,134,Pair,1,733.89
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0017,Summit Merchants Group,Sales,2026-09-03,2026-09-10,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,121,Pair,1,1266.42
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0018,Southern Supplies Group,Sales,2026-12-13,2026-12-20,LKR,1,Standard Selling,LKR,1,Completed,SLP-LTH-005,Executive Leather Sandals,146,Pair,1,2145.39
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0019,Southern Supplies Group,Sales,2026-02-16,2026-02-23,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,76,Pair,1,849.39
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0020,Summit Merchants Group,Sales,2026-06-20,2026-06-27,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,130,Pair,1,1381.15
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0020,Summit Merchants Group,Sales,2026-06-20,2026-06-27,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,148,Pair,1,813.26
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0021,Southern Trading Pvt Ltd,Sales,2026-11-30,2026-12-07,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,15,Pair,1,1288.47
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0022,Ceylon Commerce Group,Sales,2026-09-01,2026-09-08,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,39,Pair,1,1524.11
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0022,Ceylon Commerce Group,Sales,2026-09-01,2026-09-08,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,51,Pair,1,1344.27
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0023,Ceylon Commerce Group,Sales,2026-06-14,2026-06-21,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,72,Pair,1,818.76
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0024,Lanka Commerce Pvt Ltd,Sales,2026-10-18,2026-10-25,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,97,Pair,1,1379.88
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0024,Lanka Commerce Pvt Ltd,Sales,2026-10-18,2026-10-25,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,117,Pair,1,898.37
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0024,Lanka Commerce Pvt Ltd,Sales,2026-10-18,2026-10-25,LKR,1,Standard Selling,LKR,1,Completed,SLP-LTH-005,Executive Leather Sandals,37,Pair,1,2264.31
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0025,Ceylon Supplies Pvt Ltd,Sales,2026-03-24,2026-03-31,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,121,Pair,1,1533.15
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0025,Ceylon Supplies Pvt Ltd,Sales,2026-03-24,2026-03-31,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,78,Pair,1,743.92
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0025,Ceylon Supplies Pvt Ltd,Sales,2026-03-24,2026-03-31,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,72,Pair,1,1322.49
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0026,Island Merchants Distributors,Sales,2026-08-21,2026-08-28,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,136,Pair,1,795.47
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0026,Island Merchants Distributors,Sales,2026-08-21,2026-08-28,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,56,Pair,1,1469.4
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0026,Island Merchants Distributors,Sales,2026-08-21,2026-08-28,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,100,Pair,1,895.66
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0027,Ceylon Supplies Pvt Ltd,Sales,2026-11-05,2026-11-12,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,71,Pair,1,887.07
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0028,Eastern Retail Pvt Ltd,Sales,2026-12-24,2026-12-31,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,85,Pair,1,831.99
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0029,Island Commerce Group,Sales,2026-06-11,2026-06-18,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,150,Pair,1,1439.85
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0029,Island Commerce Group,Sales,2026-06-11,2026-06-18,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,126,Pair,1,738.91
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0029,Island Commerce Group,Sales,2026-06-11,2026-06-18,LKR,1,Standard Selling,LKR,1,Completed,SLP-LTH-005,Executive Leather Sandals,74,Pair,1,2204.93
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0030,Ceylon Commerce Group,Sales,2026-06-12,2026-06-19,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,65,Pair,1,1307.52
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0031,Ceylon Retail Group,Sales,2026-02-23,2026-03-02,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,13,Pair,1,1510.96
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0032,Ceylon Commerce Group,Sales,2026-01-25,2026-02-01,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,36,Pair,1,797.59
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0033,Lanka Merchants Pvt Ltd,Sales,2026-09-02,2026-09-09,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,132,Pair,1,1399.01
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0034,Ceylon Merchants Distributors,Sales,2026-09-10,2026-09-17,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,40,Pair,1,1482.7
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0034,Ceylon Merchants Distributors,Sales,2026-09-10,2026-09-17,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,116,Pair,1,874.5
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0034,Ceylon Merchants Distributors,Sales,2026-09-10,2026-09-17,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,67,Pair,1,788.13
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0035,Island Trading Group,Sales,2026-08-18,2026-08-25,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,64,Pair,1,836.74
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0035,Island Trading Group,Sales,2026-08-18,2026-08-25,LKR,1,Standard Selling,LKR,1,Completed,SLP-LTH-005,Executive Leather Sandals,30,Pair,1,2183.44
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0035,Island Trading Group,Sales,2026-08-18,2026-08-25,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,54,Pair,1,766.32
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0036,Summit Trading Pvt Ltd,Sales,2026-08-02,2026-08-09,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,82,Pair,1,1510.01
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0037,Eastern Retail Pvt Ltd,Sales,2026-12-20,2026-12-27,LKR,1,Standard Selling,LKR,1,Completed,SLP-LTH-005,Executive Leather Sandals,39,Pair,1,2296.78
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0037,Eastern Retail Pvt Ltd,Sales,2026-12-20,2026-12-27,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,48,Pair,1,1335.12
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0037,Eastern Retail Pvt Ltd,Sales,2026-12-20,2026-12-27,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,46,Pair,1,719.46
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0038,Island Retail Pvt Ltd,Sales,2026-11-06,2026-11-13,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,79,Pair,1,1471.84
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0038,Island Retail Pvt Ltd,Sales,2026-11-06,2026-11-13,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,136,Pair,1,755.18
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0039,Southern Merchants Group,Sales,2026-08-13,2026-08-20,LKR,1,Standard Selling,LKR,1,Completed,SLP-LTH-005,Executive Leather Sandals,15,Pair,1,2429.87
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0040,Ceylon Supplies Pvt Ltd,Sales,2026-10-24,2026-10-31,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,121,Pair,1,774.39
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0040,Ceylon Supplies Pvt Ltd,Sales,2026-10-24,2026-10-31,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,135,Pair,1,1560.17
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0040,Ceylon Supplies Pvt Ltd,Sales,2026-10-24,2026-10-31,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,130,Pair,1,845.95
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0041,Lanka Commerce Pvt Ltd,Sales,2026-12-11,2026-12-18,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,112,Pair,1,791.82
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0041,Lanka Commerce Pvt Ltd,Sales,2026-12-11,2026-12-18,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,150,Pair,1,1384.42
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0041,Lanka Commerce Pvt Ltd,Sales,2026-12-11,2026-12-18,LKR,1,Standard Selling,LKR,1,Completed,SLP-LTH-005,Executive Leather Sandals,32,Pair,1,2229.5
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0042,Island Commerce Pvt Ltd,Sales,2026-07-31,2026-08-07,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,58,Pair,1,763.05
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0042,Island Commerce Pvt Ltd,Sales,2026-07-31,2026-08-07,LKR,1,Standard Selling,LKR,1,Completed,SLP-LTH-005,Executive Leather Sandals,137,Pair,1,2320.43
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0042,Island Commerce Pvt Ltd,Sales,2026-07-31,2026-08-07,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,23,Pair,1,829.99
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0043,Southern Trading Pvt Ltd,Sales,2026-06-01,2026-06-08,LKR,1,Standard Selling,LKR,1,Completed,SLP-LTH-005,Executive Leather Sandals,50,Pair,1,2228.39
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0043,Southern Trading Pvt Ltd,Sales,2026-06-01,2026-06-08,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,13,Pair,1,1277.24
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0043,Southern Trading Pvt Ltd,Sales,2026-06-01,2026-06-08,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,33,Pair,1,1419.86
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0044,Southern Commerce Distributors,Sales,2026-03-04,2026-03-11,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,130,Pair,1,1423.44
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0044,Southern Commerce Distributors,Sales,2026-03-04,2026-03-11,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,47,Pair,1,749.9
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0044,Southern Commerce Distributors,Sales,2026-03-04,2026-03-11,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,140,Pair,1,1308.77
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0045,Ceylon Supplies Pvt Ltd,Sales,2026-05-26,2026-06-02,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,86,Pair,1,900.04
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0045,Ceylon Supplies Pvt Ltd,Sales,2026-05-26,2026-06-02,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,135,Pair,1,1540.6
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0046,Island Commerce Group,Sales,2026-06-29,2026-07-06,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,58,Pair,1,808.13
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0046,Island Commerce Group,Sales,2026-06-29,2026-07-06,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,71,Pair,1,1485.28
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0047,Island Retail Distributors,Sales,2026-01-26,2026-02-02,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,136,Pair,1,806.57
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0047,Island Retail Distributors,Sales,2026-01-26,2026-02-02,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,42,Pair,1,1269.12
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0048,Island Retail Distributors,Sales,2026-02-25,2026-03-04,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,114,Pair,1,903.74
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0048,Island Retail Distributors,Sales,2026-02-25,2026-03-04,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,49,Pair,1,1199.66
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0049,Eastern Commerce Group,Sales,2026-11-20,2026-11-27,LKR,1,Standard Selling,LKR,1,Completed,SLP-LTH-005,Executive Leather Sandals,134,Pair,1,2392.67
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0049,Eastern Commerce Group,Sales,2026-11-20,2026-11-27,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,19,Pair,1,772.7
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0049,Eastern Commerce Group,Sales,2026-11-20,2026-11-27,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,70,Pair,1,1290.06
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0050,Island Commerce Distributors,Sales,2026-02-20,2026-02-27,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,86,Pair,1,907.33
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0050,Island Commerce Distributors,Sales,2026-02-20,2026-02-27,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,21,Pair,1,744.13
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0050,Island Commerce Distributors,Sales,2026-02-20,2026-02-27,LKR,1,Standard Selling,LKR,1,Completed,SLP-LTH-005,Executive Leather Sandals,24,Pair,1,2223.31
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0051,Island Trading Group,Sales,2026-03-18,2026-03-25,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,30,Pair,1,1286.54
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0051,Island Trading Group,Sales,2026-03-18,2026-03-25,LKR,1,Standard Selling,LKR,1,Completed,SLP-LTH-005,Executive Leather Sandals,107,Pair,1,2318.77
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0051,Island Trading Group,Sales,2026-03-18,2026-03-25,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,71,Pair,1,862.49
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0052,Island Trading Pvt Ltd,Sales,2026-05-03,2026-05-10,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,149,Pair,1,824.96
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0052,Island Trading Pvt Ltd,Sales,2026-05-03,2026-05-10,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,123,Pair,1,804.66
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0052,Island Trading Pvt Ltd,Sales,2026-05-03,2026-05-10,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,86,Pair,1,1291.33
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0053,Island Commerce Pvt Ltd,Sales,2026-08-25,2026-09-01,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,107,Pair,1,870.7
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0053,Island Commerce Pvt Ltd,Sales,2026-08-25,2026-09-01,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,85,Pair,1,1348.81
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0054,Island Trading Group,Sales,2026-12-08,2026-12-15,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,68,Pair,1,874.58
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0054,Island Trading Group,Sales,2026-12-08,2026-12-15,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,100,Pair,1,733.85
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0054,Island Trading Group,Sales,2026-12-08,2026-12-15,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,58,Pair,1,1288.39
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0055,Eastern Retail Pvt Ltd,Sales,2026-11-19,2026-11-26,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,43,Pair,1,817.46
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0055,Eastern Retail Pvt Ltd,Sales,2026-11-19,2026-11-26,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,85,Pair,1,1439.09
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0056,Ceylon Supplies Pvt Ltd,Sales,2026-04-15,2026-04-22,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,133,Pair,1,1559.85
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0056,Ceylon Supplies Pvt Ltd,Sales,2026-04-15,2026-04-22,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,85,Pair,1,1308.82
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0056,Ceylon Supplies Pvt Ltd,Sales,2026-04-15,2026-04-22,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,96,Pair,1,790.91
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0057,Eastern Retail Pvt Ltd,Sales,2026-03-16,2026-03-23,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,13,Pair,1,1427.35
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0057,Eastern Retail Pvt Ltd,Sales,2026-03-16,2026-03-23,LKR,1,Standard Selling,LKR,1,Completed,SLP-RBR-001,Classic Rubber Slippers,41,Pair,1,857.75
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0057,Eastern Retail Pvt Ltd,Sales,2026-03-16,2026-03-23,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,77,Pair,1,1282.49
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0058,Island Merchants Distributors,Sales,2026-02-27,2026-03-06,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,26,Pair,1,1497.27
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0058,Island Merchants Distributors,Sales,2026-02-27,2026-03-06,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,128,Pair,1,1335.28
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0058,Island Merchants Distributors,Sales,2026-02-27,2026-03-06,LKR,1,Standard Selling,LKR,1,Completed,SLP-LTH-005,Executive Leather Sandals,87,Pair,1,2327.4
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0059,Island Retail Pvt Ltd,Sales,2026-01-25,2026-02-01,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,147,Pair,1,1209.55
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0060,Summit Commerce Pvt Ltd,Sales,2026-12-15,2026-12-22,LKR,1,Standard Selling,LKR,1,Completed,SLP-EVA-002,EVA Comfort Slippers,35,Pair,1,1322.98
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0060,Summit Commerce Pvt Ltd,Sales,2026-12-15,2026-12-22,LKR,1,Standard Selling,LKR,1,Completed,SLP-KID-004,Kids Printed Slippers,114,Pair,1,804.06
+Wealth Footwear Industries (Pvt) Ltd,SAL-ORD-2026-0060,Summit Commerce Pvt Ltd,Sales,2026-12-15,2026-12-22,LKR,1,Standard Selling,LKR,1,Completed,SLP-STR-003,Premium Strap Slippers,81,Pair,1,1383.67
